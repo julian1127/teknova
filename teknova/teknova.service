@@ -1,0 +1,17 @@
+[Unit]
+Description=Servidor Teknova
+After=network.target
+
+[Service]
+Type=simple
+User=julian
+WorkingDirectory=/home/julian/Escritorio/teknova
+ExecStart=/usr/bin/env bash -lc 'cd "/home/julian/Escritorio/teknova" && exec python3 server.py'
+Restart=always
+RestartSec=5
+StandardOutput=/tmp/teknova-service.log
+StandardError=/tmp/teknova-service.log
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

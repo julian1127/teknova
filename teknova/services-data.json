@@ -1,0 +1,3080 @@
+{
+  "dispositivos": [
+    {
+      "id": "celular",
+      "nombre": "Celular",
+      "descripcion": "Reparación y servicios para teléfonos móviles."
+    }
+  ],
+  "marcas": [
+    {
+      "id": "apple",
+      "nombre": "Apple",
+      "modelos": [
+        { "nombre": "iPhone 15" },
+        { "nombre": "iPhone 14" },
+        { "nombre": "iPhone 13" },
+        { "nombre": "iPhone 12" }
+      ]
+    },
+    {
+      "id": "samsung",
+      "nombre": "Samsung",
+      "modelos": [
+        { "nombre": "Galaxy A55" },
+        { "nombre": "Galaxy S23" },
+        { "nombre": "Galaxy A14" },
+        { "nombre": "Galaxy M14" }
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "nombre": "Xiaomi",
+      "modelos": [
+        { "nombre": "Redmi Note 12" },
+        { "nombre": "Poco X5" },
+        { "nombre": "Redmi 12" }
+      ]
+    },
+    {
+      "id": "motorola",
+      "nombre": "Motorola",
+      "modelos": [
+        { "nombre": "Moto G54" },
+        { "nombre": "Moto G23" },
+        { "nombre": "Moto Edge 40" }
+      ]
+    },
+    {
+      "id": "huawei",
+      "nombre": "Huawei",
+      "modelos": [
+        { "nombre": "P50 Lite" },
+        { "nombre": "nova 11" },
+        { "nombre": "Y9a" }
+      ]
+    },
+    {
+      "id": "oppo",
+      "nombre": "Oppo",
+      "modelos": [
+        { "nombre": "Reno 11" },
+        { "nombre": "A18" },
+        { "nombre": "Find X6" }
+      ]
+    },
+    {
+      "id": "huawei",
+      "nombre": "Huawei",
+      "modelos": [
+        { "nombre": "P50 Lite" },
+        { "nombre": "nova 11" },
+        { "nombre": "Y9a" }
+      ]
+    },
+    {
+      "id": "realme",
+      "nombre": "Realme",
+      "modelos": [
+        { "nombre": "Narzo 70" },
+        { "nombre": "C53" },
+        { "nombre": "GT 3" }
+      ]
+    },
+    {
+      "id": "vivo",
+      "nombre": "Vivo",
+      "modelos": [
+        { "nombre": "Y200" },
+        { "nombre": "V27" },
+        { "nombre": "X90" }
+      ]
+    },
+    {
+      "id": "honor",
+      "nombre": "Honor",
+      "modelos": [
+        { "nombre": "Magic6" },
+        { "nombre": "X7" },
+        { "nombre": "90 Lite" }
+      ]
+    },
+    {
+      "id": "nokia",
+      "nombre": "Nokia",
+      "modelos": [
+        { "nombre": "G22" },
+        { "nombre": "C32" },
+        { "nombre": "XR21" }
+      ]
+    },
+    {
+      "id": "tecno",
+      "nombre": "Tecno",
+      "modelos": [
+        { "nombre": "Camon 30" },
+        { "nombre": "Spark 20" },
+        { "nombre": "Pouvoir 5" }
+      ]
+    },
+    {
+      "id": "infinix",
+      "nombre": "Infinix",
+      "modelos": [
+        { "nombre": "Hot 40" },
+        { "nombre": "Note 40" },
+        { "nombre": "Zero 60" }
+      ]
+    }
+  ],
+  "servicios": [
+    {
+      "id": "pantalla",
+      "nombre": "Cambio de pantalla",
+      "imagen": "img/modulo.jpg",
+      "descripcion": "Reemplazo profesional de pantalla para restaurar imagen, tacto y claridad.",
+      "precioBase": "$120.000",
+      "incluyeBase": [
+        "Pantalla nueva",
+        "Instalación profesional",
+        "Prueba de tacto"
+      ],
+      "tiempoBase": "1 a 2 horas",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/modulo.jpg",
+              "precio": "$120.000",
+              "descripcion": "Cambio de pantalla para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Pantalla nueva",
+                "Instalación profesional",
+                "Prueba de tacto"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pantalla para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bateria",
+      "nombre": "Cambio de batería",
+      "imagen": "img/bateria.jpg",
+      "descripcion": "Reemplazo de batería para recuperar autonomía y rendimiento del equipo.",
+      "precioBase": "$95.000",
+      "incluyeBase": [
+        "Batería nueva",
+        "Prueba de carga",
+        "Limpieza interna"
+      ],
+      "tiempoBase": "1 hora",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/bateria.jpg",
+              "precio": "$95.000",
+              "descripcion": "Cambio de batería para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Batería nueva",
+                "Prueba de carga",
+                "Limpieza interna"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de batería para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pin-carga",
+      "nombre": "Cambio de pin de carga",
+      "imagen": "img/pin.jpg",
+      "descripcion": "Reparación del conector de carga para que el equipo vuelva a cargar bien.",
+      "precioBase": "$70.000",
+      "incluyeBase": [
+        "Pin de carga nuevo",
+        "Prueba de carga",
+        "Revisión del conector"
+      ],
+      "tiempoBase": "1 a 2 horas",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/pin.jpg",
+              "precio": "$70.000",
+              "descripcion": "Cambio de pin de carga para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Pin de carga nuevo",
+                "Prueba de carga",
+                "Revisión del conector"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de pin de carga para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camara",
+      "nombre": "Cambio de cámara",
+      "imagen": "img/camara.jpg",
+      "descripcion": "Reemplazo del módulo de cámara para recuperar nitidez y funcionamiento.",
+      "precioBase": "$140.000",
+      "incluyeBase": [
+        "Cámara nueva",
+        "Prueba de enfoque",
+        "Ajuste final"
+      ],
+      "tiempoBase": "2 a 3 horas",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/camara.jpg",
+              "precio": "$140.000",
+              "descripcion": "Cambio de cámara para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Cámara nueva",
+                "Prueba de enfoque",
+                "Ajuste final"
+              ],
+              "tiempo": "2 a 3 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de cámara para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parlante",
+      "nombre": "Cambio de parlante",
+      "imagen": "img/parlante.jpg",
+      "descripcion": "Reemplazo del parlante para restaurar el audio y el volumen.",
+      "precioBase": "$65.000",
+      "incluyeBase": [
+        "Parlante nuevo",
+        "Prueba de audio",
+        "Limpieza"
+      ],
+      "tiempoBase": "1 hora",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/parlante.jpg",
+              "precio": "$65.000",
+              "descripcion": "Cambio de parlante para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Parlante nuevo",
+                "Prueba de audio",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de parlante para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "microfono",
+      "nombre": "Cambio de micrófono",
+      "imagen": "img/logo.jpg",
+      "descripcion": "Reemplazo del micrófono para mejorar llamadas y grabaciones.",
+      "precioBase": "$55.000",
+      "incluyeBase": [
+        "Micrófono nuevo",
+        "Prueba de audio",
+        "Revisión"
+      ],
+      "tiempoBase": "1 hora",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$55.000",
+              "descripcion": "Cambio de micrófono para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Micrófono nuevo",
+                "Prueba de audio",
+                "Revisión"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de micrófono para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tapa-trasera",
+      "nombre": "Cambio de tapa trasera",
+      "imagen": "img/logo.jpg",
+      "descripcion": "Reemplazo de la tapa trasera para devolver estética y protección.",
+      "precioBase": "$60.000",
+      "incluyeBase": [
+        "Tapa nueva",
+        "Prueba de ajuste",
+        "Limpieza"
+      ],
+      "tiempoBase": "1 hora",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$60.000",
+              "descripcion": "Cambio de tapa trasera para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Tapa nueva",
+                "Prueba de ajuste",
+                "Limpieza"
+              ],
+              "tiempo": "1 hora",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito cambio de tapa trasera para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "nombre": "Actualización de software",
+      "imagen": "img/software.jpg",
+      "descripcion": "Optimización del sistema y actualización para mayor estabilidad y seguridad.",
+      "precioBase": "$45.000",
+      "incluyeBase": [
+        "Actualización",
+        "Optimización",
+        "Prueba de funcionamiento"
+      ],
+      "tiempoBase": "45 minutos",
+      "garantiaBase": "30 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/software.jpg",
+              "precio": "$45.000",
+              "descripcion": "Actualización de software para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Actualización",
+                "Optimización",
+                "Prueba de funcionamiento"
+              ],
+              "tiempo": "45 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito actualización de software para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desbloqueo",
+      "nombre": "Desbloqueo",
+      "imagen": "img/logo.jpg",
+      "descripcion": "Desbloqueo del equipo para recuperar el acceso al sistema.",
+      "precioBase": "$80.000",
+      "incluyeBase": [
+        "Desbloqueo",
+        "Prueba de acceso",
+        "Asesoría"
+      ],
+      "tiempoBase": "1 a 2 horas",
+      "garantiaBase": "30 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$80.000",
+              "descripcion": "Desbloqueo para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Desbloqueo",
+                "Prueba de acceso",
+                "Asesoría"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito desbloqueo para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "nombre": "Diagnóstico",
+      "imagen": "img/logo.jpg",
+      "descripcion": "Diagnóstico técnico para identificar fallas y recomendar la mejor solución.",
+      "precioBase": "$35.000",
+      "incluyeBase": [
+        "Diagnóstico",
+        "Informe técnico",
+        "Asesoría"
+      ],
+      "tiempoBase": "30 minutos",
+      "garantiaBase": "30 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$35.000",
+              "descripcion": "Diagnóstico para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Diagnóstico",
+                "Informe técnico",
+                "Asesoría"
+              ],
+              "tiempo": "30 minutos",
+              "garantia": "30 días",
+              "whatsapp": "Hola, necesito diagnóstico para Infinix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otros",
+      "nombre": "Otros servicios",
+      "imagen": "img/logo.jpg",
+      "descripcion": "Asistencia técnica especializada para casos adicionales o consultoría.",
+      "precioBase": "$70.000",
+      "incluyeBase": [
+        "Asesoría",
+        "Diagnóstico",
+        "Revisión especializada"
+      ],
+      "tiempoBase": "1 a 2 horas",
+      "garantiaBase": "90 días",
+      "marcas": [
+        {
+          "id": "samsung",
+          "nombre": "Samsung",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Samsung</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Samsung con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Samsung."
+            }
+          ]
+        },
+        {
+          "id": "xiaomi",
+          "nombre": "Xiaomi",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Xiaomi</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Xiaomi con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Xiaomi."
+            }
+          ]
+        },
+        {
+          "id": "motorola",
+          "nombre": "Motorola",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Motorola</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Motorola con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Motorola."
+            }
+          ]
+        },
+        {
+          "id": "apple",
+          "nombre": "Apple (iPhone)",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Apple (iPhone)</text></svg>",
+          "modelos": [
+            {
+              "nombre": "iPhone estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Apple (iPhone) con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Apple (iPhone)."
+            }
+          ]
+        },
+        {
+          "id": "huawei",
+          "nombre": "Huawei",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Huawei</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Huawei con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Huawei."
+            }
+          ]
+        },
+        {
+          "id": "oppo",
+          "nombre": "Oppo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Oppo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Oppo con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Oppo."
+            }
+          ]
+        },
+        {
+          "id": "realme",
+          "nombre": "Realme",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Realme</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Realme con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Realme."
+            }
+          ]
+        },
+        {
+          "id": "vivo",
+          "nombre": "Vivo",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Vivo</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Vivo con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Vivo."
+            }
+          ]
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Honor</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Honor con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Honor."
+            }
+          ]
+        },
+        {
+          "id": "nokia",
+          "nombre": "Nokia",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Nokia</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Nokia con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Nokia."
+            }
+          ]
+        },
+        {
+          "id": "tecno",
+          "nombre": "Tecno",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Tecno</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Tecno con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Tecno."
+            }
+          ]
+        },
+        {
+          "id": "infinix",
+          "nombre": "Infinix",
+          "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='86' viewBox='0 0 140 86'><rect width='140' height='86' rx='14' fill='%230A84FF'/><text x='70' y='46' font-family='Arial, sans-serif' font-size='15' text-anchor='middle' fill='white'>Infinix</text></svg>",
+          "modelos": [
+            {
+              "nombre": "Modelo estándar",
+              "imagen": "img/logo.jpg",
+              "precio": "$70.000",
+              "descripcion": "Otros servicios para Infinix con revisión profesional y prueba final.",
+              "incluye": [
+                "Asesoría",
+                "Diagnóstico",
+                "Revisión especializada"
+              ],
+              "tiempo": "1 a 2 horas",
+              "garantia": "90 días",
+              "whatsapp": "Hola, necesito otros servicios para Infinix."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

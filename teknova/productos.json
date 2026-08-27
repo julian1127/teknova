@@ -1,0 +1,370 @@
+{
+  "productos": [
+    {
+      "id": "audifonos",
+      "nombre": "AURICULARES VINCHA BLUETOOTH P2961",
+      "categoria": "Auriculares",
+      "precio": "$35.000",
+      "descripcion": "Auriculares inalámbricos Bluetooth P2961 tipo vincha, con micrófono, driver de 40 mm, controles de reproducción, entrada auxiliar 3.5 mm y diseño cómodo.",
+      "especificaciones": [
+        "Auriculares inalámbricos Bluetooth modelo P2961.",
+        "Diseño tipo vincha, cómodo para uso diario.",
+        "Formato Sport Headphones, según información del empaque.",
+        "Driver informado de 40 mm.",
+        "Batería informada de 200 mAh.",
+        "Permite control de volumen, reproducción y pausa.",
+        "Incluye función de micrófono para llamadas.",
+        "Compatible con uso inalámbrico, conexión auxiliar y SD.",
+        "Cable de carga incluido con conexión USB a tipo C.",
+        "Diseño liviano con almohadillas acolchadas para mayor comodidad."
+      ],
+      "imagenes": [
+        "img/productos/audi1.jpg",
+        "img/productos/audi2.jpg"
+      ]
+    },
+    {
+      "id": "audifonos2",
+      "nombre": "AURICULARES VINCHA BLUETOOTH SBY-46/0490",
+      "categoria": "Auriculares",
+      "precio": "$40.000",
+      "descripcion": "Disfrutá música, llamadas y radio FM con sonido estéreo, Bluetooth 5.3 y compatibilidad TF para una experiencia más completa.",
+      "especificaciones": [
+        "Auriculares Bluetooth ideales para música, gaming, llamadas y uso diario con sonido estéreo de alta calidad.",
+        "Tecnología Bluetooth 5.3 que brinda conexión rápida, estable y mayor compatibilidad con dispositivos.",
+        "Sonido HiFi y HD Voice para una experiencia más clara y envolvente.",
+        "Compatibles con celulares, tablets, notebooks, PCs y dispositivos Bluetooth.",
+        "Incluyen entrada auxiliar 3.5 mm para utilizar con cable cuando sea necesario.",
+        "Función manos libres integrada para responder llamadas fácilmente.",
+        "Compatibles con tarjeta TF/MicroSD para reproducir música directamente desde memoria externa.",
+        "Radio FM incorporada para escuchar emisoras sin necesidad de otros dispositivos.",
+        "Controles integrados para:",
+        "Cambiar canciones",
+        "Ajustar volumen",
+        "Atender llamadas",
+        "Activar asistente de voz",
+        "Diseño cómodo y moderno ideal para entretenimiento, trabajo y gaming.",
+        "Excelente relación precio-calidad, stock real y disponibilidad inmediata para venta mayorista online."
+      ],
+      "imagenes": [
+        "img/productos/audi3.jpg",
+        "img/productos/audi4.jpg"
+      ]
+    },
+    {
+        "id": "audifonos3",
+        "nombre": "AURICULAR VINCHA BLUETOOTH LP-3500",
+        "categoria": "auriculares",
+        "precio": "32.000",
+        "descripcion": "Auriculares Bluetooth Legatus LP-3500. Vincha acolchada, con micrófono y gran sonido. En negro, gris, azul oscuro y rojo. Súmalo a tu catalogo.",
+        "especificaciones": [
+         "Modelo: LP-3500",
+         "Conectividad Bluetooth inalámbrica",
+         "Diseño de vincha ergonómica ajustable",
+         "Micrófono incorporado para llamadas",
+         "Sonido nítido con graves potentes",
+         "Almohadillas acolchadas ultra cómodas",
+         "Colores disponibles: negro, gris, azul oscuro y rojo",
+         "Batería recargable de larga duración."
+
+         ],
+
+        "imagenes": [
+          "img/productos/audi5.jpg",
+          "img/productos/audi6.jpg"
+        ]
+    },
+    {
+        "id": "audifonos4",
+        "nombre": "AURICULAR VINCHA BLUETOOTH SBY-16/0489",
+        "categoria": "auriculares",
+        "precio": "38.000",
+        "descripcion": "Auriculares vincha Bluetooth SBY-16 con luces RGB, micrófono, entrada AUX 3.5 mm, soporte tarjeta TF, radio FM y batería recargable.",
+        "especificaciones": [
+          "Auriculares inalámbricos tipo vincha modelo SBY-16.",
+          "Conexión inalámbrica Bluetooth para uso con celulares, tablets, notebooks y otros dispositivos compatibles.",
+          "Diseño estéreo con sonido HiFi y efecto de sonido envolvente.",
+          "Luces RGB multicolor en los laterales.",
+          "Micrófono incorporado para llamadas con manos libres.",
+          "Vincha ajustable para mayor comodidad de uso.",
+          "Entrada auxiliar 3.5 mm AUX para reproducción por cable.",
+          "Soporte para tarjeta TF / Micro SD para reproducción de música.",
+          "Función radio FM con frecuencia 87.5–108 MHz según empaque.",
+          "Parlantes de 40 mm.",
+          "Batería recargable de litio 250 mAh según caja.",
+          "Alcance inalámbrico aproximado: 10 metros.",
+          "Carga mediante cable USB incluido.",
+          "Ideal para música, juegos, llamadas, estudio, viajes o uso diario."
+        ],
+
+        "imagenes": [
+           "img/productos/audi7.jpg",
+           "img/productos/audi8.jpg"
+        ]
+    },
+    {
+        "id": "audifonos5",
+        "nombre": "AURICULAR VINCHA BLUETOOTH P47 HQ-232/0002",
+        "categoria": "auriculares",
+        "precio": "30.000",
+        "descripcion": "Auriculares inalámbricos Bluetooth P47 tipo vincha, con micrófono, driver de 40 mm, controles integrados, batería de 200 mAh y cable USB a micro USB.",
+        "especificaciones": [
+          "Auriculares inalámbricos Bluetooth modelo P47.",
+          "Versión Bluetooth informada: 5.0 + EDR.",
+          "Diseño tipo vincha con almohadillas acolchadas.",
+          "Driver informado de 40 mm.",
+          "Alcance de conexión informado: aprox. 10 metros.",
+          "Incluye micrófono para llamadas.",
+          "Permite controlar volumen, reproducción, pausa y llamadas desde el auricular.",
+          "Compatible con uso inalámbrico Bluetooth, modo con cable auxiliar y SD.",
+          "Batería informada de 200 mAh.",
+          "Incluye cable de carga USB a micro USB."
+        ],
+        
+        "imagenes": [
+           "img/productos/audi9.jpg",
+           "img/productos/audi10.jpg"
+          ]
+    },
+    {
+        "id": "audifonos6",
+        "nombre": "AURICULARES BLUETOOTH VINCHA CAT47",
+        "categoria": "auriculares",
+        "precio": "30.000",
+        "descripcion": "Auriculares Cat P47 Bluetooth 5.0 con diseño de orejas de gato, luces RGB, micrófono incorporado, vincha ajustable, entrada AUX, soporte TF y carga USB.",
+        "especificaciones": [
+          "Auriculares inalámbricos tipo vincha modelo P47, diseño Cat con orejas de gato.",
+          "Conexión Bluetooth 5.0 según empaque.",
+          "Diseño cómodo y ajustable para mayor estabilidad durante el uso.",
+          "Cuenta con luces RGB decorativas en las orejas, con diseño de luces de colores.",
+          "Sonido de alta definición, con altavoz dinámico de 50 mm según empaque.",
+          "Micrófono incorporado para llamadas con manos libres.",
+          "Control con botones para operar funciones principales del auricular.",
+          "Soporte para tarjeta TF, permitiendo reproducir música en formato MP3.",
+          "Entrada auxiliar para uso con cable AUX.",
+          "Batería recargable mediante cable USB incluido.",
+          "Diseño plegable/ajustable, práctico para uso diario, viajes o entretenimiento.",
+          "Incluye auriculares y cable de carga USB a Micro USB."
+        ],
+        
+        "imagenes": [
+            "img/productos/audi12.jpg",
+            "img/productos/audi13.jpg"
+          ]
+    },
+    {
+        "id": "audifonos7",
+        "nombre": "AURICULARES VINCHA BLUETOOTH B32",
+        "categoria": "auriculares",
+        "precio": "30.000",
+        "descripcion": "Auriculares inalámbricos Bluetooth B32 tipo vincha, con luz LED colorida, micrófono, controles integrados y entrada auxiliar 3.5 mm.",
+        "especificaciones": [
+          "Auriculares inalámbricos Bluetooth modelo B32.",
+          "Diseño tipo vincha con almohadillas acolchadas.",
+          "Parlantes de 40 mm, según empaque.",
+          "Luz LED colorida en los laterales.",
+          "Incluye micrófono para llamadas manos libres.",
+          "Cuenta con controles integrados para música, volumen y llamadas.",
+          "Entrada auxiliar 3.5 mm para uso con cable.",
+          "Compatible con dispositivos Bluetooth.",
+          "Carga mediante cable USB a Micro USB."
+        ],
+        
+        "imagenes": [
+            "img/productos/audi14.jpg",
+            "img/productos/audi15.jpg"
+          ]
+    },
+    {
+        "id": "audifonos8",
+        "nombre": "AURICULARES VINCHA BLUETOOTH 160-M3",
+        "categoria": "auriculares",
+        "precio": "30.000",
+        "descripcion": "Auriculares Bluetooth 160-M3 tipo vincha, con micrófono, driver de 40 mm, controles integrados, entrada auxiliar, ranura TF y carga Type-C.",
+        "especificaciones": [
+          "Auriculares inalámbricos Bluetooth modelo 160-M3.",
+          "Versión inalámbrica informada: V5.3.",
+          "Diseño tipo vincha con almohadillas acolchadas.",
+          "Driver informado de 40 mm.",
+          "Incluye micrófono para llamadas manos libres.",
+          "Permite controlar canciones, volumen, pausa, reproducción y llamadas.",
+          "Compatible con dispositivos Bluetooth, PC y celulares.",
+          "Cuenta con entrada auxiliar 3.5 mm y SD.",
+          "Incluye ranura para tarjeta TF.",
+          "Incluye cable de carga USB a Type-C."
+        ],
+        
+        "imagenes": [
+            "img/productos/audi16.jpg",
+            "img/productos/audi17.jpg"
+          ]
+    },
+    {
+        "id": "audifonos9",
+        "nombre": "AURICULARES VINCHA BLUETOOTH WH-XB710N",
+        "categoria": "auriculares",
+        "precio": "40.000",
+        "descripcion": "Auriculares Bluetooth WH-XB710N tipo vincha, con micrófono, controles integrados, entrada auxiliar, ranura para tarjeta y carga Type-C.",
+        "especificaciones": [
+          "Auriculares inalámbricos Bluetooth modelo WH-XB710N.",
+          "Diseño tipo vincha con almohadillas acolchadas.",
+          "Formato liviano y plegable, según información del empaque.",
+          "Permite controlar música desde el auricular.",
+          "Incluye micrófono para llamadas.",
+          "Cuenta con entrada auxiliar 3.5 mm y SD.",
+          "Incluye ranura para tarjeta de memoria.",
+          "Incluye cable de carga USB a Type-C.",
+          "Autonomía informada de hasta 11 horas, según empaque.",
+          "Diseño cómodo para música, llamadas y uso diario."
+        ],
+        
+        "imagenes": [
+            "img/productos/audi18.jpg",
+            "img/productos/audi19.jpg"
+          ]
+    },
+    {
+        "id": "audifonos10",
+        "nombre": "AURICULAR BLUETOOTH SD09 CON PANTALLA INTELIGENTE ANC/ENC BLANCO",
+        "categoria": "auriculares",
+        "precio": "$35.000",
+        "descripcion": "Auriculares Bluetooth SD09 con pantalla inteligente, cancelación de ruido ANC/ENC, micrófono HD y estuche de carga. DISPONIBLE EN BLANCO Y NEGRO",
+        "especificaciones": [
+         "Pantalla LED inteligente en estuche de carga",
+         "Cancelación de ruido activa (ANC) y ambiental (ENC)",
+         "Bluetooth de última generación para conexión estable y rápida",
+         "Diseño in-ear con gran aislamiento acústico",
+         "Micrófono integrado de alta fidelidad",
+         "Función táctil para control de llamadas y reproducción",
+         "Estuche portátil con carga rápida",
+         "Diseño moderno y elegante, ideal para usuarios exigentes",
+         "DISPONIBLE EN BLANCO Y NEGRO." 
+        ],
+
+        "imagenes": [
+          "img/productos/auri.jpg",
+          "img/productos/auri1.jpg"
+        ]
+    },
+    {  "id":"audifonos11", 
+       "nombre": "AURICULAR BLUETOOTH BT",
+       "categoria": "auriculares",
+       "precio": "25.000",
+       "descripcion": "Auriculares inalámbricos con sonido premium y diseño ergonómico. Compatibles con iPhone y Android. Resistentes al sudor (IPX4). Ideales para música, llamadas y deporte.",
+       "especificaciones": [
+        "Hasta 6 horas por carga, carga rápida USB-C",
+        "Resistencia al agua y sudor (IPX4)",
+        "Panel táctil para controlar música, llamadas."
+
+      ],
+       "imagenes": [
+        "img/productos/auri2.jpg",
+        "img/productos/auri3.jpg"
+       ]
+    },
+    {  "id": "audifonos12", 
+       "nombre": "AURICULAR BLUETOOTH DEPORTIVO JS-370",
+       "categoria": "auriculares",
+       "precio": "20.000",
+       "descripcion": "Auriculares Bluetooth deportivos Time JS-370 Open Ear con estuche de carga, Bluetooth 5.4 y hasta 20hs de autonomía. Stock inmediato.",
+       "especificaciones":[
+        "Auriculares Bluetooth deportivos Time JS-370 con diseño Open Ear ergonómico y agarre tipo clip para máxima comodidad y estabilidad.",
+        "Ideales para running, gimnasio, ciclismo, motociclistas y actividades deportivas gracias a su ajuste seguro y resistencia al sudor.",
+        "Tecnología Bluetooth 5.4 que ofrece conexión rápida, estable y de alta calidad con Android, iPhone, tablets, notebooks y más.",
+        "Sonido estéreo TWS (True Wireless) con excelente definición y experiencia envolvente.",
+        "Control táctil integrado para gestionar música, llamadas y asistentes virtuales fácilmente.",
+        "Micrófono incorporado para llamadas claras y uso manos libres.",
+        "Estuche de carga portátil con pantalla LED indicadora de batería y capacidad para realizar entre 3 y 5 recargas completas.",
+        "Autonomía de hasta 5 horas por carga y hasta 20 horas de uso total utilizando el estuche.",
+        "Diseño liviano y cómodo: cada auricular pesa solo 3,6 gramos.",
+        "Carga magnética segura y práctica mediante cable USB Tipo C.",
+        "Alcance inalámbrico de hasta 10-15 metros para mayor libertad de movimiento.",
+        "Excelente relación precio-calidad, stock real y disponibilidad inmediata para venta mayorista online."
+      ],
+       "imagenes": [
+        "img/productos/auri4.jpg",
+        "img/productos/auri5.jpg"
+       ]
+    },
+    {
+      "id": "audifonos13",
+      "nombre": "AURICULAR BLUETOOTH D09 NEGRO PREMIUM",
+      "categoria": "auriculares",
+      "precio": "$30.000",
+      "descripcion": "El Auricular Bluetooth D09 Negro Premium cuenta con conectividad Bluetooth 6.0, parlantes de 14 mm y una autonomía de reproducción de música de hasta 5 horas.",
+      "especificaciones": [
+        "Chip: Lanxun",
+        "Versión Bluetooth: 6.0",
+        "Altavoz: 14 mm",
+        "Batería del auricular: 33 mAh",
+        "Batería del estuche de carga: 300 mAh",
+        "Duración en espera (apagado): aproximadamente 180 días",
+        "Reproducción de música: 5 horas",
+        "Tiempo de conversación: 5 horas",
+        "Tiempo de carga del auricular: aproximadamente 40 minutos",
+        "Tiempo de recarga del estuche de carga: aproximadamente 1 hora",
+        "Alcance de comunicación: 10 metros",
+        "Interfaz de carga: Tipo C",
+        "Voltaje de carga: DC 5 V/1 A."
+      ],
+      "imagenes": [
+        "img/productos/auri6.jpg",
+        "img/productos/auri7.jpg"
+      ]
+    },
+    {
+      "id": "cargador",
+      "nombre": "Cargador Rápido USB",
+      "categoria": "Cargadores",
+      "precio": "$18.000",
+      "descripcion": "Cargador rápido con protección contra sobrecarga y compatibilidad con carga de smartphones y tablets.",
+      "especificaciones": [
+        "Salida 18W",
+        "Protección contra sobrecalentamiento",
+        "Cable incluido",
+        "Compatible con múltiples dispositivos"
+      ],
+      "imagenes": [
+        "img/productos/cargador.svg",
+        "img/productos/cargador.svg",
+        "img/productos/cargador.svg"
+      ]
+    },
+    {
+      "id": "fundas",
+      "nombre": "Fundas Premium",
+      "categoria": "Fundas",
+      "precio": "$12.000",
+      "descripcion": "Fundas protectoras con acabado antideslizante que resguardan tu teléfono contra golpes y arañazos.",
+      "especificaciones": [
+        "Material flexible reforzado",
+        "Protección contra caídas",
+        "Ajuste perfecto para el dispositivo",
+        "Disponible en varios colores"
+      ],
+      "imagenes": [
+        "img/productos/fundas.svg",
+        "img/productos/fundas.svg",
+        "img/productos/fundas.svg"
+      ]
+    },
+    {
+      "id": "templado",
+      "nombre": "Vidrio Templado",
+      "categoria": "Vidrios",
+      "precio": "$15.000",
+      "descripcion": "Protección de pantalla con alta resistencia a golpes y huellas, fácil de instalar y sin burbujas.",
+      "especificaciones": [
+        "Dureza 9H",
+        "Acabado oleofóbico",
+        "Resistente a rayaduras",
+        "Fácil aplicación"
+      ],
+      "imagenes": [
+        "img/productos/templado.svg",
+        "img/productos/templado.svg",
+        "img/productos/templado.svg"
+      ]
+    }
+  ]
+}

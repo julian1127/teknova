@@ -1,0 +1,18 @@
+[
+  {
+    "fullname": "julian david",
+    "email": "chaconjulian036@gmail.com",
+    "username": "admin",
+    "password": "admin",
+    "role": "administrador",
+    "status": "activo"
+  },
+  {
+    "fullname": "julian beleño",
+    "email": "juliandavid1127@gmail.com",
+    "username": "julian",
+    "password": "julian1",
+    "role": "administrador",
+    "status": "activo"
+  }
+]
